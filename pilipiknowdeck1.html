@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PiliPiKnow Deck 1</title>
+    <link rel="preload" as="image" href="Deck%201_Front-01.png">
+    <link rel="preload" as="image" href="REV1_Deck1_Front-01-optimized.png">
 </head>
 <body>
 <style>
@@ -208,9 +210,14 @@
     }
 
     .card-front {
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
+      padding: 0;
+    }
+
+    .card-front img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
     }
 
     .card-back {
@@ -223,6 +230,10 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+    }
+
+    .card-back img.fit-entire-card {
+      object-fit: contain;
     }
 
     .card-back h2 {
@@ -430,9 +441,11 @@
       <!-- CARD 1 -->
       <div class="flashcard-item active" data-category="fruits">
         <div class="card" onclick="this.classList.toggle('is-flipped')">
-          <div class="card-face card-front" style="background-image: url('Deck%201_Front-01.png');"></div>
+          <div class="card-face card-front">
+            <img src="Deck 1_Front-01.png" alt="" decoding="async" fetchpriority="high">
+          </div>
           <div class="card-face card-back">
-            <img src="REV1_Deck1_Front-01-optimized.png" alt="Apple: the apple is healthy">
+            <img src="REV1_Deck1_Front-01-optimized.png" alt="Apple: the apple is healthy" decoding="async" fetchpriority="high">
           </div>
         </div>
       </div>
@@ -440,9 +453,11 @@
       <!-- CARD 2 -->
       <div class="flashcard-item" data-category="fruits">
         <div class="card" onclick="this.classList.toggle('is-flipped')">
-          <div class="card-face card-front" style="background-image: url('Deck%201_Front-02.png');"></div>
+          <div class="card-face card-front">
+            <img src="Deck 1_Front-02.png" alt="" decoding="async">
+          </div>
           <div class="card-face card-back">
-            <img src="REV1_Deck1_Front-02-optimized.png" alt="Orange: the orange is juicy">
+            <img src="REV1_Deck1_Front-02-optimized.png" alt="Orange: the orange is juicy" decoding="async">
           </div>
         </div>
       </div>
@@ -450,9 +465,11 @@
       <!-- CARD 3 -->
       <div class="flashcard-item" data-category="fruits">
         <div class="card" onclick="this.classList.toggle('is-flipped')">
-          <div class="card-face card-front" style="background-image: url('Deck%201_Front-03.png');"></div>
+          <div class="card-face card-front">
+            <img src="Deck 1_Front-03.png" alt="" decoding="async">
+          </div>
           <div class="card-face card-back">
-            <img src="REV1_Deck1_Front-03-optimized.png" alt="Banana flashcard">
+            <img src="REV1_Deck1_Front-03-optimized.png" alt="Banana flashcard" decoding="async">
           </div>
         </div>
       </div>
@@ -460,9 +477,11 @@
       <!-- CARD 4 -->
       <div class="flashcard-item" data-category="fruits">
         <div class="card" onclick="this.classList.toggle('is-flipped')">
-          <div class="card-face card-front" style="background-image: url('Deck%201_Front-04.png');"></div>
+          <div class="card-face card-front">
+            <img src="Deck 1_Front-04.png" alt="" decoding="async">
+          </div>
           <div class="card-face card-back">
-            <img src="REV1_Deck1_Front-04-optimized.png" alt="Mango flashcard">
+            <img src="REV1_Deck1_Front-04-optimized.png" alt="Mango flashcard" decoding="async">
           </div>
         </div>
       </div>
@@ -470,9 +489,11 @@
       <!-- CARD 5 -->
       <div class="flashcard-item" data-category="animals">
         <div class="card" onclick="this.classList.toggle('is-flipped')">
-          <div class="card-face card-front" style="background-image: url('Deck%201_Front-05.png');"></div>
+          <div class="card-face card-front">
+            <img src="Deck 1_Front-05.png" alt="" decoding="async">
+          </div>
           <div class="card-face card-back">
-            <img src="REV1_Deck1_Front-05-optimized.png" alt="Cat flashcard">
+            <img src="REV1_Deck1_Front-05-optimized.png" alt="Cat flashcard" decoding="async">
           </div>
         </div>
       </div>
@@ -480,9 +501,11 @@
       <!-- CARD 6 -->
       <div class="flashcard-item" data-category="animals">
         <div class="card" onclick="this.classList.toggle('is-flipped')">
-          <div class="card-face card-front" style="background-image: url('Deck%201_Front-06.png');"></div>
+          <div class="card-face card-front">
+            <img src="Deck 1_Front-06.png" alt="" decoding="async">
+          </div>
           <div class="card-face card-back">
-            <img src="REV1_Deck1_Front-06-optimized.png" alt="Bear flashcard">
+            <img src="REV1_Deck1_Front-06-optimized.png" alt="Bear flashcard" decoding="async">
           </div>
         </div>
       </div>
@@ -490,9 +513,11 @@
       <!-- CARD 7 -->
       <div class="flashcard-item" data-category="animals">
         <div class="card" onclick="this.classList.toggle('is-flipped')">
-          <div class="card-face card-front" style="background-image: url('Deck%201_Front-07.png');"></div>
+          <div class="card-face card-front">
+            <img src="Deck 1_Front-07.png" alt="" decoding="async">
+          </div>
           <div class="card-face card-back">
-            <img src="REV1_Deck1_Front-07-optimized.png" alt="Cow flashcard">
+            <img src="REV1_Deck1_Front-07-optimized.png" alt="Cow flashcard" decoding="async">
           </div>
         </div>
       </div>
@@ -500,9 +525,11 @@
       <!-- CARD 8 -->
       <div class="flashcard-item" data-category="everyday">
         <div class="card" onclick="this.classList.toggle('is-flipped')">
-          <div class="card-face card-front" style="background-image: url('Deck%201_Front-08.png');"></div>
+          <div class="card-face card-front">
+            <img src="Deck 1_Front-08.png" alt="" decoding="async">
+          </div>
           <div class="card-face card-back">
-            <img src="REV1_Deck1_Front-08-optimized.png" alt="Shirt flashcard">
+            <img class="fit-entire-card" src="REV1_Deck%201_Front-08.png" alt="The shirt is red" decoding="async">
           </div>
         </div>
       </div>
@@ -510,9 +537,11 @@
       <!-- CARD 9 -->
       <div class="flashcard-item" data-category="everyday">
         <div class="card" onclick="this.classList.toggle('is-flipped')">
-          <div class="card-face card-front" style="background-image: url('Deck%201_Front-09.png');"></div>
+          <div class="card-face card-front">
+            <img src="Deck 1_Front-09.png" alt="" decoding="async">
+          </div>
           <div class="card-face card-back">
-            <img src="REV1_Deck1_Front-09-optimized.png" alt="Flower flashcard">
+            <img class="fit-entire-card" src="REV1_Deck%201_Front-09.png" alt="The flower is purple" decoding="async">
           </div>
         </div>
       </div>
