@@ -770,6 +770,18 @@
 
     .home-button { width: 44px; min-width: 44px; height: 44px; min-height: 44px; padding: 0; justify-content: center; gap: 0; border-radius: 50%; }
     .home-button svg { width: 30px; height: 30px; flex: none; }
+
+    @media (orientation: landscape) and (max-width: 900px) {
+      html, body { width: 100%; height: 100dvh; min-height: 100dvh; overflow: hidden; }
+      body { display: flex; flex-direction: column; }
+      .navbar { flex: 0 0 52px; height: 52px; min-height: 52px; padding: 5px 12px; }
+      .progress-container { flex: 0 0 6px; }
+      .main-workspace { flex: 1 1 auto; min-height: 0; height: auto; justify-content: center; padding: 6px 8px; }
+      .deck-container { flex: 0 0 auto; width: min(94vw, 520px, calc((100dvh - 107px) * 1.7778)); max-width: 520px; margin: 0 auto 4px; }
+      .controls { flex: 0 0 auto; justify-content: center; width: 100%; max-width: 320px; margin: 0 auto; gap: 8px; }
+      #prevBtn.btn, #nextBtn.btn { flex: 0 1 150px; width: 150px; max-width: 150px; padding: 7px 12px; font-size: 0.82rem; line-height: 1.2; }
+      .home-button { top: 4px; left: 8px; }
+    }
   </style>
 </head>
 <body>
