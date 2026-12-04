@@ -288,6 +288,7 @@
   max-width: 500px;
   height: auto;
   transform: scale(1.4);
+  filter: contrast(1.18) saturate(1.12) drop-shadow(0 16px 18px rgba(23, 77, 64, 0.16));
 }
  
   /* Wavy bottom edge */
@@ -440,7 +441,8 @@
       right: -10px;
       bottom: 20px;
       font-size: 8rem;
-      opacity: 0.15;
+      opacity: 0.32;
+      filter: contrast(1.4) saturate(1.35);
       user-select: none;
       pointer-events: none;
     }
@@ -763,6 +765,191 @@
       .footer-col--contact {
         flex-basis: 100%;
       }
+    }
+
+    /* Keep the desktop visual structure consistent on smaller screens. */
+    @media (max-width: 900px) {
+      .navbar {
+        flex-wrap: nowrap;
+      }
+
+      .pk-hero-inner {
+        flex-wrap: nowrap;
+        padding-left: 24px;
+        padding-right: 24px;
+      }
+
+      .pk-hero-text {
+        flex: 1 1 55%;
+        max-width: 55%;
+        align-items: flex-start;
+        text-align: left;
+      }
+
+      .pk-hero-visual {
+        flex: 1 1 45%;
+      }
+
+      .pk-actions,
+      .pk-chips {
+        justify-content: flex-start;
+      }
+
+      .decks-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .navbar {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 10px 12px;
+      }
+
+      .navbar nav {
+        width: auto;
+      }
+
+      .nav-links {
+        gap: 10px;
+      }
+
+      .nav-links a {
+        font-size: 0.82rem;
+      }
+
+      .logo-text {
+        font-size: 1.25rem;
+      }
+
+      .pk-hero-inner {
+        padding: 28px 12px 72px;
+        gap: 8px;
+      }
+
+      .pk-hero-text {
+        flex-basis: 58%;
+        max-width: 58%;
+        gap: 12px;
+      }
+
+      .pk-hero-visual {
+        flex-basis: 42%;
+      }
+
+      .pk-pill {
+        min-height: 32px;
+        padding: 0 10px;
+        font-size: 0.72rem;
+      }
+
+      .pk-title {
+        font-size: clamp(1.35rem, 7vw, 2rem);
+      }
+
+      .pk-lead {
+        font-size: 0.78rem;
+        line-height: 1.45;
+      }
+
+      .pk-btn {
+        width: auto;
+        min-height: 46px;
+        padding: 0 16px;
+        font-size: 0.88rem;
+      }
+
+      .pk-chips {
+        gap: 6px;
+      }
+
+      .pk-chips li {
+        min-height: 32px;
+        padding: 0 8px;
+        font-size: 0.68rem;
+      }
+
+      .pk-hero-img {
+        max-width: 220px;
+      }
+
+      .decks-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+      }
+
+      .deck-card {
+        min-height: 230px;
+        padding: 16px 12px;
+        border-radius: 18px;
+      }
+
+      .deck-card h3 {
+        font-size: 1.05rem;
+      }
+
+      .deck-card p {
+        font-size: 0.72rem;
+      }
+
+      .deck-tag {
+        font-size: 0.65rem;
+      }
+
+      .start-btn {
+        padding: 10px 4px;
+        font-size: 0.78rem;
+        border-radius: 12px;
+      }
+
+      .card-bg-icon {
+        font-size: 5rem;
+        right: -18px;
+        bottom: 42px;
+      }
+    }
+    /* Final responsive layout - applied consistently across devices */
+    @media (max-width: 900px) {
+      .navbar { padding: 14px 20px; }
+      .nav-links { gap: 18px; }
+      .pk-hero-inner { flex-wrap: nowrap; padding: 40px 24px 96px; gap: 24px; }
+      .pk-hero-text { flex: 1 1 55%; max-width: 55%; align-items: flex-start; text-align: left; }
+      .pk-hero-visual { flex: 1 1 45%; }
+      .pk-hero-img { max-width: 380px; }
+      .decks-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+      .deck-card { min-height: 290px; }
+    }
+
+    @media (max-width: 600px) {
+      .navbar { flex-wrap: nowrap; justify-content: space-between; padding: 10px 12px; }
+      .navbar-brand { gap: 8px; }
+      .logo-icon { width: 34px; height: 34px; }
+      .logo-text { font-size: 1.2rem; }
+      .nav-links { gap: 10px; }
+      .nav-links a { font-size: 0.82rem; }
+
+      .pk-hero-inner { flex-wrap: wrap; padding: 32px 16px 84px; gap: 18px; }
+      .pk-hero-text { flex: 1 1 100%; max-width: 100%; align-items: center; text-align: center; gap: 16px; }
+      .pk-title { font-size: clamp(1.8rem, 8.5vw, 2.35rem); }
+      .pk-lead { max-width: 520px; font-size: 1rem; }
+      .pk-actions, .pk-chips { justify-content: center; }
+      .pk-hero-visual { flex: 1 1 100%; }
+      .pk-hero-img { max-width: 280px; transform: scale(1.08); }
+
+      .decks-section { margin: 32px auto; }
+      .section-title { font-size: 1.55rem; margin-bottom: 20px; }
+      .decks-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+      .deck-card { min-height: 250px; padding: 18px 10px; border-radius: 18px; }
+      .deck-card h3 { font-size: 1.05rem; }
+      .deck-card p { font-size: 0.72rem; }
+      .deck-tag { font-size: 0.62rem; padding: 3px 8px; }
+      .start-btn { padding: 10px 4px; font-size: 0.72rem; border-radius: 12px; }
+
+      .footer-top { gap: 24px; }
+      .footer-col { flex: 1 1 calc(50% - 12px); }
+      .footer-col--contact { flex-basis: 100%; }
     }
   </style>
 </head>

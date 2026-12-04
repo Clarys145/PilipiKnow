@@ -572,6 +572,77 @@
         flex-basis: 100%;
       }
     }
+
+    /* Preserve the desktop structure on tablet and phone screens. */
+    @media (max-width: 900px) {
+      .navbar {
+        flex-wrap: nowrap;
+      }
+
+      .vm-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .navbar {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 10px 12px;
+      }
+
+      .navbar nav {
+        width: auto;
+      }
+
+      .nav-links {
+        gap: 10px;
+      }
+
+      .nav-links a {
+        font-size: 0.82rem;
+      }
+
+      .vm-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .vm-card {
+        padding: 20px 14px;
+      }
+
+      .vm-card p {
+        font-size: 0.95rem;
+      }
+    }
+    /* Final responsive layout - applied consistently across devices */
+    @media (max-width: 900px) {
+      .navbar { padding: 14px 20px; }
+      .nav-links { gap: 18px; }
+      .hero-banner { padding: 44px 24px; }
+      .vm-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 600px) {
+      .navbar { flex-wrap: nowrap; justify-content: space-between; padding: 10px 12px; }
+      .navbar-brand { gap: 8px; }
+      .logo-icon { width: 34px; height: 34px; }
+      .logo-text { font-size: 1.2rem; }
+      .navbar nav { width: auto; }
+      .nav-links { justify-content: flex-end; gap: 10px; }
+      .nav-links a { font-size: 0.82rem; }
+      .hero-banner { padding: 34px 16px; }
+      .hero-banner h1 { font-size: 2rem; }
+      .about-section { margin: 28px auto; padding: 0 14px; }
+      .about-card { padding: 26px 18px; }
+      .vm-section { padding: 0 14px; }
+      .vm-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      .vm-card { padding: 20px 12px; }
+      .footer-top { gap: 24px; }
+      .footer-col { flex: 1 1 calc(50% - 12px); }
+      .footer-col--contact { flex-basis: 100%; }
+    }
   </style>
 </head>
 <body>
