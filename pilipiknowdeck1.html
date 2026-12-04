@@ -736,6 +736,28 @@
         padding: 0 9px;
       }
     }
+    /* Final tablet layout reset */
+    @media (orientation: portrait) and (min-width: 601px) and (max-width: 900px) {
+      html, body { height: auto; min-height: 100dvh; overflow-x: hidden; overflow-y: auto; }
+      .navbar { height: 64px; min-height: 64px; padding: 8px 18px; }
+      .main-workspace { justify-content: flex-start; align-items: center; min-height: calc(100dvh - 70px); height: auto; padding: 58px 12px 24px; }
+      .home-button { top: 68px; left: 16px; min-height: 36px; height: 36px; padding: 0 10px; font-size: 0.72rem; }
+      .home-button svg { width: 15px; height: 15px; }
+      .deck-container { width: 92vw; max-width: 720px; margin: 0 auto 12px; }
+      .controls { position: static; transform: none; display: flex; justify-content: center; width: 92vw; max-width: 720px; margin: 0 auto; gap: 12px; }
+      #prevBtn, #nextBtn { width: 150px; max-width: 150px; padding: 12px 18px; }
+    }
+
+    @media (orientation: landscape) and (min-width: 601px) and (max-width: 900px) {
+      html, body { height: auto; min-height: 100dvh; overflow-x: hidden; overflow-y: auto; }
+      .navbar { height: 52px; min-height: 52px; padding: 5px 12px; }
+      .main-workspace { justify-content: flex-start; align-items: center; min-height: calc(100dvh - 58px); height: auto; padding: 8px 12px 18px; }
+      .home-button { top: 60px; left: 12px; min-height: 34px; height: 34px; padding: 0 9px; font-size: 0.7rem; }
+      .home-button svg { width: 14px; height: 14px; }
+      .deck-container { width: min(62vw, 520px, calc((100dvh - 150px) * 1.7778)); max-width: 520px; margin: 0 auto 8px; }
+      .controls { position: static; left: auto; bottom: auto; transform: none; display: grid; grid-template-columns: 150px 150px; justify-content: center; width: 310px; max-width: calc(100vw - 24px); margin: 0 auto; gap: 10px; }
+      #prevBtn, #nextBtn { display: block; width: 150px; max-width: 150px; padding: 10px 16px; }
+    }
   </style>
 </head>
 <body>
