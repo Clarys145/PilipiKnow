@@ -654,6 +654,29 @@
       .home-button { top: 6px; left: 12px; min-height: 34px; height: 34px; padding: 0 10px; border-radius: 17px; gap: 4px; font-size: 0.75rem; }
       .home-button svg { width: 15px; height: 15px; }
     }
+
+    /* Final scrollability rule for every device and orientation. */
+    html, body {
+      height: auto;
+      min-height: 100dvh;
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+
+    @media (max-width: 900px) {
+      .main-workspace {
+        min-height: calc(100dvh - 58px);
+        height: auto;
+      }
+
+      .controls {
+        position: static;
+        left: auto;
+        bottom: auto;
+        transform: none;
+        display: flex;
+      }
+    }
   </style>
 </head>
 <body>
