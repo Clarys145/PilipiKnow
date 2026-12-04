@@ -762,10 +762,13 @@
       .main-workspace { justify-content: flex-start; align-items: center; min-height: calc(100dvh - 52px); height: auto; padding: 46px 8px 10px; }
       .home-button { top: 0; left: 8px; min-height: 34px; height: 34px; padding: 0 9px; font-size: 0.72rem; }
       .home-button svg { width: 14px; height: 14px; }
-      .deck-container { width: min(96vw, 520px, calc((100dvh - 180px) * 1.7778)); max-width: 520px; margin: 0 auto 4px; }
+      .deck-container { width: min(96vw, 520px, calc((100dvh - 150px) * 1.7778)); max-width: 520px; margin: 0 auto 4px; }
       .controls { position: static; left: auto; bottom: auto; transform: none; display: flex; justify-content: center; width: 100%; max-width: 320px; margin: 0 auto; gap: 10px; }
-      #prevBtn, #nextBtn { flex: 0 1 150px; width: 150px; max-width: 150px; padding: 8px 12px; font-size: 0.88rem; }
+      #prevBtn.btn, #nextBtn.btn { flex: 0 1 150px; width: 150px; max-width: 150px; padding: 8px 12px; font-size: 0.88rem; }
     }
+
+    .home-button { width: 44px; min-width: 44px; height: 44px; min-height: 44px; padding: 0; justify-content: center; gap: 0; border-radius: 50%; }
+    .home-button svg { width: 20px; height: 20px; flex: none; }
   </style>
 </head>
 <body>
@@ -797,7 +800,6 @@
   <main class="main-workspace">
     <a class="home-button" href="index.html" aria-label="Return to homepage">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"></path><path d="M5 10v10h14V10M9 20v-6h6v6"></path></svg>
-      <span>Home</span>
     </a>
     <div class="deck-container">
 
