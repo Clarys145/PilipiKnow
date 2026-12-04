@@ -1052,7 +1052,7 @@
         const image = face.querySelector('img');
         if (!image) return;
         face.style.backgroundImage = 'url("' + image.src + '")';
-        face.style.backgroundSize = 'cover';
+        face.style.backgroundSize = image.classList.contains('fit-entire-card') ? 'contain' : 'cover';
         face.style.backgroundPosition = 'center';
         face.style.backgroundRepeat = 'no-repeat';
         image.style.opacity = '0';
